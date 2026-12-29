@@ -174,7 +174,7 @@ const caratula = [
       filaCaratula("Sección", "U"),
       filaCaratula("Fecha", "15/10/2026"),
       filaCaratula("Grupo", "Grupo A"),
-      filaCaratula("Repositorio", "https://github.com/francito69/SW705U-grupo-A"),
+      filaCaratula("Repositorio", "https://github.com/franzinga/SW705U-grupo-A"),
     ],
   }),
   espacio(1400),

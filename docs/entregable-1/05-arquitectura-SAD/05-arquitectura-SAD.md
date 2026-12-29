@@ -133,7 +133,7 @@ ightarrow\) Interceptor `AuditService` genera registro inmutable en `bitacora_au
 ---
 
 ### 5.2.3. Vista de Desarrollo
-* **Propósito:** Especificar la arquitectura del código fuente, estándares de empaquetamiento y gestión de dependencias en el repositorio GitHub (`https://github.com/francito69/SW705U-grupo-A`).
+* **Propósito:** Especificar la arquitectura del código fuente, estándares de empaquetamiento y gestión de dependencias en el repositorio GitHub (`https://github.com/franzinga/SW705U-grupo-A`).
 * **Estructura Oficial del Repositorio:**
 ```text
 sw705u-grupo-a/
