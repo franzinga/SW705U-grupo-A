@@ -4,7 +4,7 @@
 ![Curso](<https://img.shields.io/badge/Curso-SW705U%20Taller%20de%20Ingenier%C3%ADa%20de%20Software%20I-green?style=for-the-badge>)
 ![Grupo](<https://img.shields.io/badge/Grupo-Grupo%20A-orange?style=for-the-badge>)
 ![Estado](<https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=for-the-badge>)
-[![CI](https://github.com/francito69/SW705U-grupo-A/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/francito69/SW705U-grupo-A/actions/workflows/ci.yml)
+[![CI](https://github.com/franzinga/SW705U-grupo-A/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/franzinga/SW705U-grupo-A/actions/workflows/ci.yml)
 
 Repositorio oficial del **Sistema de Información Clínico-Administrativo (SIRA)** para la sede San Borja de la **Clínica San Rafael S.A.C.**, desarrollado en la **Universidad Nacional de Ingeniería (UNI)** para la asignatura **SW705U - Taller de Ingeniería de Software I**.
 

@@ -2,7 +2,7 @@
 
 **Fecha de corte:** 2026-11-26 (día 6 de 10)  
 **Equipo:** Grupo A (`SW705U`) — Albino Soto, Christopher Henrry · Inga Champi, Franz Joe · Rashuaman Sapallanay, Ricco Didier  
-**Repositorio:** https://github.com/francito69/SW705U-grupo-A  
+**Repositorio:** https://github.com/franzinga/SW705U-grupo-A  
 
 ---
 

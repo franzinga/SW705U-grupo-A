@@ -2,7 +2,7 @@
 
 Periodo: 2026-11-19 al 2026-12-02 · Versión: v0.2.0  
 Equipo: Grupo A (`SW705U`) — Albino Soto, Christopher Henrry · Inga Champi, Franz Joe · Rashuaman Sapallanay, Ricco Didier  
-Repositorio: https://github.com/francito69/SW705U-grupo-A · Release: https://github.com/francito69/SW705U-grupo-A/releases/tag/v0.2.0
+Repositorio: https://github.com/franzinga/SW705U-grupo-A · Release: https://github.com/franzinga/SW705U-grupo-A/releases/tag/v0.2.0
 
 ## 1. Objetivo y resultado
 

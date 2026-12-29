@@ -226,7 +226,7 @@ A continuación se documentan en formato normalizado las estructuras de campos d
 
 ## 6.3. Scripts SQL Oficiales del Repositorio (`database/`)
 
-El diseño de base de datos se estructura en tres archivos SQL versionados en el repositorio GitHub (`https://github.com/francito69/SW705U-grupo-A`):
+El diseño de base de datos se estructura en tres archivos SQL versionados en el repositorio GitHub (`https://github.com/franzinga/SW705U-grupo-A`):
 
 ### 6.3.1. Script de Creación DDL Oficial (`database/01-esquema.sql`)
 A continuación se presenta el extracto representativo del script de creación, destacando la definición de la tabla `citas`, el trigger anti-borrado de la HCE y la tabla de auditoría:
